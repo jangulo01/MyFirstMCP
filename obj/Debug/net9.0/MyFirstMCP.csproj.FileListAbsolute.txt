@@ -1,0 +1,5 @@
+C:\Users\joari\MyFirstMCP\MyFirstMCP\obj\Debug\net9.0\MyFirstMCP.csproj.AssemblyReference.cache
+C:\Users\joari\MyFirstMCP\MyFirstMCP\obj\Debug\net9.0\MyFirstMCP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joari\MyFirstMCP\MyFirstMCP\obj\Debug\net9.0\MyFirstMCP.AssemblyInfoInputs.cache
+C:\Users\joari\MyFirstMCP\MyFirstMCP\obj\Debug\net9.0\MyFirstMCP.AssemblyInfo.cs
+C:\Users\joari\MyFirstMCP\MyFirstMCP\obj\Debug\net9.0\MyFirstMCP.csproj.CoreCompileInputs.cache
